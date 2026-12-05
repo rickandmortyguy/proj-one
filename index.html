@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project One</title>
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    
 
     <style>
         body {
@@ -21,19 +23,49 @@
             box-shadow: 0 6px 10px rgba(0, 0, 0, 0.199);
         }
 
+        .container-button_hlist- button {
+            background-color: #5384df;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            margin: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            transform: scale(1);
+            transition: all 0.2s ease;
+            font-size: 16px;
+
+        }
+
+        .container-button_hlist- button:hover {
+            transform: scale(1.15);
+            margin-right: 17px;
+            margin-left: 17px;
+            background-color: #9fbbf0;
+            color: black;
+        }
+
+        .container-button_hlist- button:active {
+            transform: scale(0.95);
+            background-color: #5384df;
+            color: white;
+        }   
+
     </style>
 
 </head>
 <body>
     <div class="main-content">
         
-        <div class="container:%title.caption%">
+        <div class="container-title_caption-">
             <h1>Welcome to Project One</h1>
             <h3>An HTML project to test various things.</h3>
         </div>
 
-        <div class="container:%button-hlist%">
-            
+        <div class="container-button_hlist-">
+            <button onclick="window.location.href='page/about.html'">About</button>
+            <button onclick="window.location.href='page/about/metadata.html'">Metadata</button>
+            <button onclick="window.location.href='page/about/css-info.html'">CSS Information</button>
         </div>
 
     </div>
