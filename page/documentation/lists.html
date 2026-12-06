@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project One - Lists Documentation</title>
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <link rel="stylesheet" href="../../style.css">
+
+    <style>
+        .header-buttons button{
+            margin-bottom: 10px;
+            background-color: #9cb7e9;
+            color: #000000;
+            border: none;
+            padding: 5px 15px;
+            margin: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transform: scale(1);
+            transition: all 0.2s ease;
+            font-size: 15px;
+        }
+
+        .header-buttons button:hover {
+            transform: scale(1.15);
+            box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
+        }
+            
+        .main-content {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.199);
+        }
+
+        .container-title_caption- h3 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        .container-title_caption- p {
+            margin-top: 3px;
+            margin-bottom: 20px;
+        }
+
+        .container-title_caption- h1 {
+            margin-bottom: 15px;
+            font-size: 35px;
+        }
+
+        .code-block {
+            background-color: #dbdadacb;
+            padding: 15px;
+            border-radius: 5px;
+            display: block;
+            font-family: monospace;
+            width: fit-content;
+            max-width: 90%;
+            overflow-x: auto;
+            padding-right: 45px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="header-buttons">
+        <button onclick="window.location.href='../../index.html'">Home</button>
+    </div>
+
+    <div class="main-content">
+        <div class="container-title_caption-">
+            <h1>Lists</h1>
+            <h3>Project One documentation for lists.</h3>
+            <p><em>Docu-001</em></p>
+        </div>
+
+        <div class="container-main_body-">
+            <p>
+                Lists are a great way to organize information in a clear manner.
+                There are two main types of lists in HTML: ordered lists and unordered lists.
+                <br><br>
+                Use the <code>&lt;ol&gt;</code> tag for ordered lists and the <code>&lt;li&gt;</code> tag for every list item.
+                <br>
+                Use the <code>&lt;ul&gt;</code> tag for unordered lists and the same <code>&lt;li&gt;</code> tag for every list item.
+                <br><br>For example:<br><br>
+                <code class="code-block">
+                    # Ordered list example<br>
+                    &lt;ol&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;First ol item&lt;/li&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Second ol item&lt;/li&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Third ol item&lt;/li&gt;<br>
+                    &lt;/ol&gt;<br><br>
+                    # Unordered list example<br>
+                    &lt;ul&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;First ul item&lt;/li&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Second ul item&lt;/li&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;li&gt;Third ul item&lt;/li&gt;<br>
+                    &lt;/ul&gt;
+                </code>
+                <br><br>
+                That code would make:
+                <br><br>
+                <ol>
+                    <li>First ol item</li>
+                    <li>Second ol item</li>
+                    <li>Third ol item</li>
+                </ol>
+                <ul>
+                    <li>First ul item</li>
+                    <li>Second ul item</li>
+                    <li>Third ul item</li>
+                </ul>
+                <br><br>
+                An easy way to remember the tag for ordered and unordered lists is: <br>
+                &lt;ol&gt; = ordered list, <br>
+                &lt;ul&gt; = unordered list. <br>
+                <br>
+
+                You can also customize the list style using CSS using the following command (CSS):
+                <br><br>
+                <code class="code-block">
+                    ul { <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;list-style-type: square; <br>
+                    } <br><br>
+
+                    ol { <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;list-style-type: upper-roman; <br>
+                    }
+                </code>
+                <br><br>
+                There are a ton of different ordered list styles but the main ones are: decimal, lower-roman, upper-roman, lower-alpha, and upper-alpha. <br>
+                For unordered lists, the main styles are: disc, circle, square, and none.<br><br><br>
+
+                
+                <hr>
+
+                <br><br>
+                You can also use the <code>&lt;dl&gt;</code> tag for definition (otherwise known as description) lists, 
+                which are a list of terms and their definitions.<br>
+                For example:<br><br>
+                <code class="code-block">
+                    &lt;dl&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;dt&gt;Term 1&lt;/dt&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;dd&gt;Definition 1&lt;/dd&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;dt&gt;Term 2&lt;/dt&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;dd&gt;Definition 2&lt;/dd&gt;<br>
+                    &lt;/dl&gt;
+                </code>
+                <br><br>
+                That code would make:
+                <br><br>
+                <dl>
+                    <dt>Term 1</dt>
+                    <dd>Definition 1</dd>
+                    <dt>Term 2</dt>
+                    <dd>Definition 2</dd>
+                </dl>
+
+            </p>
+        </div>
+    </div>
+</body>
+</html>
