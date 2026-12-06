@@ -118,7 +118,7 @@
 
                 To add a video via file, use the <code>&lt;video&gt;</code> tag, like in the following:<br>
                 <div class="code-block">
-                    &lt;video src="example.mp4" controls width="480px"&gt;
+                    &lt;video src="example.mp4" controls width="480px"&gt;&lt;/video&gt;
                 </div>
                 <br><br>
                 This makes (in my case):<br><br>
@@ -133,7 +133,37 @@
                 go to share -> embed -> and copy it. Then you can just paste it into your HTML code and the video 
                 will show! For example:<br><br>
 
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/jNQXAC9IVRw?si=4OiZOEg51quPs4L5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/jNQXAC9IVRw?si=4OiZOEg51quPs4L5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br>
+                <br>
+                <em>File videos will not show in the VS Code preview but will show in a browser. Embeded videos will only show in
+                online websites.</em>
+            </p>
+            <br>
+            <hr>
+            <h1>Music & other audio</h1>
+            <p>
+                You can make an audio player with the <code>&lt;audio&gt;</code> tag:<br><br>
+                <div class="code-block">
+                    &lt;audio src="example.mp3" controls&gt;&lt;/audio&gt;
+                </div>
+                <br><br>
+                This makes (in my case)<br><br>
+
+                <audio src="example.mp3" controls></audio>
+                <br><br>
+                <em>Audio players do not typically work in VS Code preview</em>
+            </p>
+            <br>
+            <hr>
+            <h1>iFrames</h1>
+            <p>
+                iFrames can be used for interactive experiences like games and embeded stuff. You can make
+                iframes yourself or you can copy them from other websites. On <a href="http://itch.io/">itch.io</a>
+                you can copy iframes and paste them into your website, so games you upload to <a href="http://itch.io/">itch.io</a>
+                you can also play on your websites!
+
+            </p>
+
         </div>
     </div>
 </body>
