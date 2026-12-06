@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project One - Media Documentation</title>
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <link rel="stylesheet" href="../../style.css">
+
+    <style>
+        .header-buttons button{
+            margin-bottom: 10px;
+            background-color: #9cb7e9;
+            color: #000000;
+            border: none;
+            padding: 5px 15px;
+            margin: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transform: scale(1);
+            transition: all 0.2s ease;
+            font-size: 15px;
+        }
+
+        .header-buttons button:hover {
+            transform: scale(1.15);
+            box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);
+        }
+            
+        .main-content {
+            background-color: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.199);
+        }
+
+        .container-title_caption- h3 {
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        .container-title_caption- p {
+            margin-top: 3px;
+            margin-bottom: 20px;
+        }
+
+        .container-title_caption- h1 {
+            margin-bottom: 15px;
+            font-size: 35px;
+        }
+
+        .code-block {
+            background-color: #dbdadacb;
+            padding: 15px;
+            border-radius: 5px;
+            display: block;
+            font-family: monospace;
+            width: fit-content;
+            max-width: 90%;
+            overflow-x: auto;
+            padding-right: 45px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-buttons">
+        <button onclick="window.location.href='../../index.html'">Home</button>
+    </div>
+
+    <div class="main-content">
+        <div class="container-title_caption-">
+            <h1>Media</h1>
+            <h3>Project One documentation for media.</h3>
+            <p><em>Docu-004</em></p>
+        </div>
+
+        <div class="container-main_body-">
+            <p>
+                There are 4 main types of media you can use in HTML,
+            </p>
+            
+            <ul>
+                <li>Pictures</li>
+                <li>Videos</li>
+                <li>Music & other audio</li>
+                <li>iFrames</li>
+            </ul>
+            
+            <p>
+                Pictures are the easiest way to show things, videos can show more complicated things, music and audio can 
+                help add some polishing to your website, and iframes give an interactive experience.
+            </p>
+            <br>
+            
+            <hr>
+            
+            <h2>Pictures</h2>
+            <p>
+                Pictures are very easy to add. First, upload the picture file to the folder containing your HTML. Then put the following code
+                with the file path replaced with your own:<br><br>
+
+                <div class="code-block">
+                    &lt;img src="smile.png" alt="Smile!"&gt;
+                </div>
+                <br><br>
+                This makes (in my case):<br>
+                <img src="smile.png" alt="Smile!">
+                <br><br>
+                The alt is a description for the image if it can't load, and what screen-readers read out load. 
+
+            </p>
+            <br>
+            <hr>
+            <h1>Videos</h1>
+            <p>
+                Videos can be added in two ways, files and embed links.<br><br>
+
+                To add a video via file, use the <code>&lt;video&gt;</code> tag, like in the following:<br>
+                <div class="code-block">
+                    &lt;video src="example.mp4" controls width="480px"&gt;
+                </div>
+                <br><br>
+                This makes (in my case):<br><br>
+                <video src="example.mp4" controls width="480px"></video>
+                <br><br>
+                The controls attribute adds the pause button, timeline bar, etc. The width atrribute adjusts the width but also
+                maintains the aspect ratio, so it basically scales the video.
+            </p>
+
+            <p>
+                You can also embed videos. First, you can get an embed link from YouTube. Once you've found a video, 
+                go to share -> embed -> and copy it. Then you can just paste it into your HTML code and the video 
+                will show! For example:<br><br>
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/ok-plXXHlWw?si=xcG_kr9RbBbq68qS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+</body>
+</html>
