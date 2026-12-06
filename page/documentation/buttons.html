@@ -8,6 +8,10 @@
     <link rel="stylesheet" href="../../style.css">
 
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
         .header-buttons button{
             margin-bottom: 10px;
             background-color: #9cb7e9;
@@ -61,7 +65,7 @@
             overflow-x: auto;
             padding-right: 45px;
         }
-    </style>
+    </style> 
 </head>
 <body>
     <div class="header-buttons">
@@ -69,7 +73,7 @@
     </div>
 
     <div class="main-content">
-        <div class="container-title_caption-">
+        <div class="container-title_caption-" id="top">
             <h1>Buttons</h1>
             <h3>Project One documentation for buttons.</h3>
             <p><em>Docu-002</em></p>
@@ -87,7 +91,108 @@
                 <div class="code-block">
                     &lt;button&gt;Click Me&lt;/button&gt;
                 </div>
+                <br><br>
+                This code creates <button>Click Me </button><br><br>
+                However, you may notice 2 problems. One, this button does nothing when clicked. Two, this buttons is not very visually appealing.
+                The rest of this document will be fixing these problems.
+                <br><br>
+
+                <hr>
+                <h2>Functionality</h2>
+                The most common use for buttons is switching between pages. This can be done using the 
+                <code>onclick</code> attribute in the <code>&lt;button&gt;</code> element. However, in order to make the <code>onclick</code>
+                atrribute work, we need to use <code>window.location.href</code>. This piece of code tells the browser where to go once
+                the button is clicked. We can either go to a link, or a file with <code>window.location.href</code>. For a link, we just
+                need to put the link in quotes after <code>window.location.href</code>. For example:<br><br>
+
+                <div class="code-block">
+                    &lt;button onclick="window.location.href='https://www.google.com'"&gt;Go to Google&lt;/button&gt;
+                </div><br><br>
+
+                This code creates <button onclick="window.location.href='https://www.google.com'">Go to Google</button><br><br>
+                However, if we want to go to a file the process is a bit different. Similar to links,
+                we need to put the path to the file in quotes after <code>window.location.href</code>.
+                The path to the file can be confusing at first but is very simple once you understand it. 
+                Let's say we're on <em>index.html</em> and we want to go to an HTML file in a folder called <em>page.html</em>. 
+                First, we need to know where the file is in relation to the current file. If the file is in the previous folder
+                relative to the starting file (which in our case is <em>index.html</em>), we need to use <code>../</code> to go back one folder.
+                If the file is in the same folder as the starting file, we don't need to use <code>../</code>. If the file is in a subfolder
+                of the starting file, we need to use <code>foldername/</code>. So in our case, <em>index.html</em> is in the root (or main) folder,
+                and if a file is in the root folder, we never need to go back. Now <em>page.html</em> is in a subfolder called <em>page</em>, so we need to use <code>page/</code>. So the final code would be:<br><br>
+                <div class="code-block">
+                    &lt;button onclick="window.location.href='page/page.html'"&gt;Go to page.html&lt;/button&gt;
+                </div><br><br>
+                This code creates <button onclick="window.location.href='page/page.html'">Go to page.html</button><br><br>
+                If we're in <em>page.html</em> and we want to go back to <em>index.html</em>, we need to use <code>../</code> 
+                to go back one folder. So the code would be:<br><br>
+
+                <div class="code-block">
+                    &lt;button onclick="window.location.href='../index.html'"&gt;Go to index.html&lt;/button&gt;
+                </div><br><br>
+
+                This code creates <button onclick="window.location.href='../index.html'">Go to index.html</button><br><br>
                 
+                You can also use buttons to scroll to a specific part of the page. This can be done using the some JavaScript and HTML.
+                First, you need to create a div and give it an id. For example:<br><br>
+
+                <div class="code-block">
+                    &lt;div id="section1"&gt;&lt;/div&gt;
+                </div><br><br>
+
+                This code creates a div with the id of <em>section1</em>. Now we can use a button to scroll to this div.
+                We can do this with two main ways. The first is putting the <code>document.getElementById('div-name').scrollIntoView({behavior: 'smooth'})</code>
+                JavaScript in (replace div-name with the div you want to scroll to) which would make:<br><br>
+
+                <div class="code-block">
+                    &lt;button onclick="document.getElementById('top').scrollIntoView({behavior: 'smooth'})"&gt;Scroll to the top&lt;/button&gt;
+                </div><br><br>
+
+                This code creates <button onclick="document.getElementById('top').scrollIntoView({behavior: 'smooth'})">Go to top</button><br><br>
+                You can also do this by settings the scroll behavior to smooth in CSS and then just putting a # with the id. So it would look like this:<br><br>
+                
+                <div class="code-block">
+                    &lt;button onclick="location.href='#top'"&gt;Scroll to top&lt;/button&gt;
+                </div><br><br>
+
+                This would make <button onclick="location.href='#top'">Scroll to top</button>
+                <br><br><br>
+
+                <hr>
+                <h2>Visuals</h2>
+                To make buttons look visually appealing, we can just use some basic CSS. You can change the background color, text color,
+                width, height, padding, outline, shadow, and more all with CSS!<br>
+                <br>
+                <div class="code-block">
+                    button { <br>
+                        background-color: red; <br>
+                        color: white; <br>
+                        padding: 20px; <br>
+                        outline: 3px solid black; <br>
+                        box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2); <br>
+                        cursor: pointer; <br>
+                        transform: scale(1); <br>
+                        transition: all 0.2s ease; <br>
+                    } <br><br>
+                    
+                    /* You may notice the transition, this is how you can <br>use the transition when hovering and clicking: */<br><br>
+
+                    /* for hovering put :hover */ <br><br>
+
+                    button:hover {<br>
+                        transform: scale(1.15);<br>
+                        box-shadow: 0 8px 10px rgba(0, 0, 0, 0.2);<br>
+                    }
+
+                    /* for clicking use :active */
+                    button:active {
+                        transform: scale(0.95);<br>
+                        box-shadow: 0 6px 8px rgba(0, 0, 0, 0.1);<br>
+                    }
+
+                </div>
+                <br><br>
+                Research CSS to see what else you can do at <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">Mozilla</a>
+
 
             </p>
         </div>
